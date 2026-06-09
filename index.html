@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rana Younis — Software Engineering portfolio. Full-stack development, AI-powered systems, and user-focused software solutions.">
+  <title>Rana Younis | Software Engineering</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="particles" class="particles-canvas" aria-hidden="true"></canvas>
+
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-mark">RY</span>
+        <span class="nav-logo-text">Rana Younis</span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#featured-project" class="nav-link">Projects</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="hero">
+      <div class="hero-mesh"></div>
+      <div class="hero-glow hero-glow-1"></div>
+      <div class="hero-glow hero-glow-2"></div>
+
+      <div class="hero-orbs" aria-hidden="true">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+      </div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-badge fade-in">
+            <span class="hero-badge-dot"></span>
+            Available for opportunities
+          </div>
+          <p class="hero-greeting fade-in">Hello, I'm</p>
+          <h1 class="hero-name fade-in">
+            <span class="hero-name-line">Rana</span>
+            <span class="hero-name-line accent">Younis</span>
+          </h1>
+          <p class="hero-title fade-in">Software Engineering</p>
+          <p class="hero-intro fade-in">
+            I'm Rana Younis, passionate about building full-stack applications, AI-powered systems, backend services, and user-focused software solutions.
+          </p>
+          <div class="hero-buttons fade-in">
+            <a href="#featured-project" class="btn btn-primary">
+              <span>View Projects</span>
+            </a>
+            <a href="#contact" class="btn btn-secondary">
+              <span>Contact Me</span>
+            </a>
+            <a href="Rana_Younis_CV.pdf" class="btn btn-glass" download>
+              <span>Download CV</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-panel fade-in">
+          <div class="glass-panel tilt-card" data-tilt>
+            <div class="glass-panel-shine"></div>
+            <div class="glass-panel-inner">
+              <p class="glass-panel-label">Quick Contact</p>
+              <a href="mailto:Ranayoun11@gmail.com" class="hero-contact-item">
+                <span class="hero-contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </span>
+                Ranayoun11@gmail.com
+              </a>
+              <a href="tel:0507651554" class="hero-contact-item">
+                <span class="hero-contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </span>
+                050-765-1554
+              </a>
+              <a href="https://github.com/ranayo" target="_blank" rel="noopener noreferrer" class="hero-contact-item">
+                <span class="hero-contact-icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                </span>
+                github.com/ranayo
+              </a>
+              <div class="hero-stats">
+                <div class="hero-stat">
+                  <span class="hero-stat-num">2+</span>
+                  <span class="hero-stat-label">Years Experience</span>
+                </div>
+                <div class="hero-stat">
+                  <span class="hero-stat-num">6+</span>
+                  <span class="hero-stat-label">Projects</span>
+                </div>
+                <div class="hero-stat">
+                  <span class="hero-stat-num">2026</span>
+                  <span class="hero-stat-label">Graduation</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-scroll fade-in">
+        <span>Scroll to explore</span>
+        <div class="hero-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Introduction</span>
+          <h2 class="section-title">About Me</h2>
+        </div>
+        <div class="about-card glass-card tilt-card fade-in" data-tilt>
+          <div class="about-icon">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          </div>
+          <p>
+            I am studying Software Engineering at Sami Shamoon College of Engineering, expected to graduate in June 2026. I have academic and practical experience in full-stack development, backend systems, mobile applications, databases, software testing, AI-based systems, and team-based software projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section experience" id="experience">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Career</span>
+          <h2 class="section-title">Experience</h2>
+        </div>
+        <div class="timeline">
+
+          <article class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card tilt-card" data-tilt>
+              <div class="timeline-header">
+                <h3>AI Software Project Developer / Research Software Developer</h3>
+                <span class="timeline-date">Oct. 2025 – Present</span>
+              </div>
+              <p class="timeline-place">Volcani Institute, Rishon LeZion</p>
+              <ul>
+                <li>Working on AgroMind, an AI-driven decision support system and Android mobile application for smart irrigation and nitrogen fertilization.</li>
+                <li>Developed mobile features for farmers, including daily recommendations, confidence indicators, Gemini-based explanations, and comparison between AI-generated plans and user plans.</li>
+                <li>Connected AquaCrop simulation results and Genetic Algorithm optimization outputs into a structured mobile workflow based on Rolling Window / MPC-like planning.</li>
+                <li>Participated in what-if analysis, output validation, QA testing, technical documentation, and preparation material for an international research publication.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="timeline-item fade-in">
+            <div class="timeline-marker"></div>
+            <div class="timeline-card glass-card tilt-card" data-tilt>
+              <div class="timeline-header">
+                <h3>Web and Application Development Trainee</h3>
+                <span class="timeline-date">2024 – Present</span>
+              </div>
+              <p class="timeline-place">Local Office, Umm al-Fahm</p>
+              <ul>
+                <li>Gained hands-on experience building and improving websites and applications based on client needs and business requirements.</li>
+                <li>Worked on user interface development, application logic, database-related features, and enhancements for existing digital systems.</li>
+              </ul>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Project -->
+    <section class="section featured" id="featured-project">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Highlight</span>
+          <h2 class="section-title">Featured Project</h2>
+        </div>
+        <article class="featured-card tilt-card fade-in" data-tilt id="featuredCard">
+          <div class="featured-glow"></div>
+          <div class="featured-inner">
+            <div class="featured-badges">
+              <span class="badge badge-featured">Featured Project</span>
+              <span class="badge badge-ai">AI + Optimization</span>
+            </div>
+            <div class="featured-grid">
+              <div class="featured-image">
+                <div class="featured-image-frame">
+                  <img src="agromind-logo.png" alt="AgroMind logo" class="agromind-logo">
+                </div>
+              </div>
+              <div class="featured-content">
+                <h3>AgroMind – AI-Based Smart Irrigation and Fertilization Decision Support System</h3>
+                <p class="featured-desc">
+                  AgroMind is an intelligent decision support system for precision agriculture that combines crop simulation models, weather data, optimization algorithms, and a mobile application to generate daily irrigation and fertilization recommendations. The system integrates AquaCrop simulations with Genetic Algorithm optimization to improve water efficiency, fertilizer usage, crop performance, biomass production, and profitability.
+                </p>
+                <div class="tech-tags">
+                  <span>Android</span>
+                  <span>Kotlin</span>
+                  <span>Jetpack Compose</span>
+                  <span>Python</span>
+                  <span>REST APIs</span>
+                  <span>Gemini API</span>
+                  <span>AquaCrop</span>
+                  <span>Genetic Algorithms</span>
+                  <span>SQLite/Firebase</span>
+                  <span>Data Processing</span>
+                  <span>Optimization</span>
+                </div>
+                <ul class="featured-features">
+                  <li>Daily irrigation and nitrogen fertilization recommendations</li>
+                  <li>AquaCrop crop simulation integration</li>
+                  <li>Genetic Algorithm optimization workflow</li>
+                  <li>Weather data integration</li>
+                  <li>AI-generated explanations using Gemini API</li>
+                  <li>AI Plan vs. User Plan comparison</li>
+                  <li>Confidence scores and recommendation insights</li>
+                  <li>Optimization result evaluation</li>
+                  <li>Greenhouse data validation</li>
+                  <li>Mobile interface for farmers</li>
+                </ul>
+                <div class="project-actions">
+                  <button class="btn btn-primary view-details-btn" data-project="agromind">View Details</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Portfolio</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+        <div class="projects-grid">
+
+          <article class="project-card tilt-card fade-in" data-tilt>
+            <div class="project-card-accent"></div>
+            <h3>CampusFlow – Smart Academic Request Management System</h3>
+            <div class="tech-tags compact">
+              <span>Python</span><span>Django</span><span>SQLite</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>Jira</span><span>GitHub</span><span>Jenkins</span><span>OpenAI API</span>
+            </div>
+            <p>Developed a role-based academic request management platform for students, lecturers, secretaries, and administrators, supporting request submission, tracking, approval workflows, dashboards, notifications, reports, and AI chatbot support.</p>
+            <p class="project-role"><strong>Role:</strong> Full-stack development, testing, documentation, Agile teamwork, and CI workflow support.</p>
+            <div class="project-actions">
+              <button class="btn btn-primary view-details-btn" data-project="campusflow">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card fade-in" data-tilt>
+            <div class="project-card-accent"></div>
+            <h3>Compiler Construction Project</h3>
+            <div class="tech-tags compact">
+              <span>C</span><span>Lex</span><span>Yacc</span><span>Jenkins</span><span>AST</span><span>Symbol Table</span><span>Three-Address Code</span>
+            </div>
+            <p>Built a compiler for a custom procedural programming language, including lexical analysis, parsing, AST construction, semantic validation, and intermediate code generation.</p>
+            <p class="project-role"><strong>Role:</strong> Implemented parsing logic, semantic checks, symbol table handling, and three-address code generation.</p>
+            <div class="project-actions">
+              <button class="btn btn-primary view-details-btn" data-project="compiler">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card fade-in" data-tilt>
+            <div class="project-card-accent"></div>
+            <h3>eBook Library Service</h3>
+            <div class="tech-tags compact">
+              <span>C#</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>ASP.NET</span><span>SSMS</span><span>PayPal</span><span>SSL</span>
+            </div>
+            <p>Developed an eBook library management system with user roles, borrowing limits, catalog management, payment processing, and secure transactions.</p>
+            <p class="project-role"><strong>Role:</strong> Worked on backend logic, database functionality, payment flow, and secure system features.</p>
+            <div class="project-actions">
+              <button class="btn btn-primary view-details-btn" data-project="ebook">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card fade-in" data-tilt>
+            <div class="project-card-accent"></div>
+            <h3>Blockchain Project for Real-Time Data Processing</h3>
+            <div class="tech-tags compact">
+              <span>Blockchain</span><span>Smart Contracts</span><span>Python</span>
+            </div>
+            <p>Built a backend system for decentralized and secure data management using blockchain concepts, smart contracts, and Python processing.</p>
+            <p class="project-role"><strong>Role:</strong> Focused on backend processing, smart contract concepts, and secure data flow.</p>
+            <div class="project-actions">
+              <button class="btn btn-primary view-details-btn" data-project="blockchain">View Details</button>
+            </div>
+          </article>
+
+          <article class="project-card tilt-card fade-in" data-tilt>
+            <div class="project-card-accent"></div>
+            <h3>Children's Game App</h3>
+            <div class="tech-tags compact">
+              <span>C#</span><span>Python</span><span>Game Development</span>
+            </div>
+            <p>Developed an educational game application using C# and Python, focusing on interactive features and backend functionality.</p>
+            <p class="project-role"><strong>Role:</strong> Built game logic, interactive features, and backend-related functionality.</p>
+            <div class="project-actions">
+              <button class="btn btn-primary view-details-btn" data-project="children-game">View Details</button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Expertise</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+        <div class="skills-grid">
+
+          <div class="skill-group glass-card tilt-card fade-in" data-tilt>
+            <div class="skill-group-icon purple">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3>Programming Languages</h3>
+            <div class="skill-chips">
+              <span>Java</span><span>Python</span><span>JavaScript</span><span>C/C++</span><span>C#</span><span>SQL</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card tilt-card fade-in" data-tilt>
+            <div class="skill-group-icon blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            </div>
+            <h3>Web Development</h3>
+            <div class="skill-chips">
+              <span>HTML</span><span>CSS</span><span>JavaScript</span><span>ASP.NET</span><span>Django</span><span>REST APIs</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card tilt-card fade-in" data-tilt>
+            <div class="skill-group-icon teal">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+            </div>
+            <h3>Backend Technologies</h3>
+            <div class="skill-chips">
+              <span>Django</span><span>ASP.NET</span><span>REST APIs</span><span>Microservices</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card tilt-card fade-in" data-tilt>
+            <div class="skill-group-icon purple">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a10 10 0 1 0 10 10H12V2z"/><path d="M12 2a10 10 0 0 1 10 10"/><circle cx="12" cy="12" r="6"/></svg>
+            </div>
+            <h3>AI and Data Tools</h3>
+            <div class="skill-chips">
+              <span>OpenAI GPT</span><span>TensorFlow</span><span>Scikit-learn</span><span>OpenCV</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card tilt-card fade-in" data-tilt>
+            <div class="skill-group-icon beige">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+            </div>
+            <h3>Databases and Tools</h3>
+            <div class="skill-chips">
+              <span>MySQL</span><span>SQLite</span><span>SSMS</span><span>Git</span><span>GitHub</span><span>Jenkins</span><span>Jira</span><span>SSL Certificates</span>
+            </div>
+          </div>
+
+          <div class="skill-group glass-card tilt-card fade-in" data-tilt>
+            <div class="skill-group-icon blue">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <h3>Software Engineering</h3>
+            <div class="skill-chips">
+              <span>System Architecture</span><span>Software Testing</span><span>Performance Optimization</span><span>Security Enhancement</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Academic</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+        <div class="education-card glass-card tilt-card fade-in" data-tilt>
+          <div class="education-header">
+            <div class="education-icon">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+            </div>
+            <div>
+              <h3>Sami Shamoon College of Engineering</h3>
+              <p class="education-degree">B.S. Software Engineering</p>
+              <p class="education-date">Expected Graduation: June 2026</p>
+            </div>
+          </div>
+          <div class="coursework">
+            <h4>Relevant Coursework</h4>
+            <div class="coursework-chips">
+              <span>Data Structures</span>
+              <span>Algorithms I-II</span>
+              <span>Databases</span>
+              <span>Operating Systems</span>
+              <span>Computer Architecture</span>
+              <span>Computer Communications</span>
+              <span>Computer Networks</span>
+              <span>Data Security</span>
+              <span>Object-Oriented Programming</span>
+              <span>Advanced OOP</span>
+              <span>Software Engineering</span>
+              <span>Software Testing and Quality</span>
+              <span>Compilation</span>
+              <span>Parallel and Distributed Computing</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header fade-in">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 class="section-title">Contact</h2>
+        </div>
+        <p class="contact-intro fade-in">I'm open to internships, collaborations, and software engineering opportunities. Feel free to reach out!</p>
+
+        <div class="contact-content fade-in">
+          <div class="contact-info">
+            <div class="contact-links">
+              <a href="mailto:Ranayoun11@gmail.com" class="contact-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                Ranayoun11@gmail.com
+              </a>
+              <a href="tel:0507651554" class="contact-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                050-765-1554
+              </a>
+              <a href="https://github.com/ranayo" target="_blank" rel="noopener noreferrer" class="contact-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
+                github.com/ranayo
+              </a>
+              <a href="https://www.linkedin.com/in/ranayounis" target="_blank" rel="noopener noreferrer" class="contact-link">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                linkedin.com/in/ranayounis
+              </a>
+            </div>
+            <div class="contact-buttons">
+              <a href="mailto:Ranayoun11@gmail.com" class="btn btn-primary">Email</a>
+              <a href="tel:0507651554" class="btn btn-secondary">Call</a>
+              <a href="https://github.com/ranayo" target="_blank" rel="noopener noreferrer" class="btn btn-glass">GitHub</a>
+              <a href="https://www.linkedin.com/in/ranayounis" target="_blank" rel="noopener noreferrer" class="btn btn-glass">LinkedIn</a>
+              <a href="Rana_Younis_CV.pdf" class="btn btn-glass" download>Download CV</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="nav-logo-mark">RY</span>
+        <p>&copy; 2026 Rana Younis. All rights reserved.</p>
+      </div>
+      <div class="footer-contact">
+        <a href="mailto:Ranayoun11@gmail.com">Ranayoun11@gmail.com</a>
+        <span class="footer-divider">·</span>
+        <a href="tel:0507651554">050-765-1554</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal glass-card" id="projectModal" role="dialog" aria-labelledby="modalTitle" aria-modal="true">
+      <button class="modal-close" id="modalClose" aria-label="Close modal">&times;</button>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-subtitle" id="modalSubtitle"></p>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
